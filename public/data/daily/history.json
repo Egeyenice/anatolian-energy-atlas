@@ -5618,12 +5618,12 @@
       "gas": 123.53,
       "hydro": 329.06,
       "wind": 128.71,
-      "solar": 20.9,
-      "other_renewables": 54.2,
+      "solar": 21.06,
+      "other_renewables": 54.29,
       "other_fossil": 2.22,
       "other": 2.02
     },
-    "totalGWh": 967.62,
+    "totalGWh": 967.87,
     "renewableShare": 55.1
   },
   {
@@ -5632,15 +5632,15 @@
     "unit": "MWh",
     "totalsGWh": {
       "coal": 329.53,
-      "gas": 100.38,
+      "gas": 100.42,
       "hydro": 337.24,
-      "wind": 92.69,
-      "solar": 12.53,
-      "other_renewables": 53.75,
+      "wind": 92.72,
+      "solar": 12.61,
+      "other_renewables": 53.87,
       "other_fossil": 2.26,
       "other": 1.97
     },
-    "totalGWh": 930.35,
+    "totalGWh": 930.63,
     "renewableShare": 53.3
   },
   {
@@ -5648,16 +5648,50 @@
     "hoursAvailable": 24,
     "unit": "MWh",
     "totalsGWh": {
-      "coal": 251.64,
-      "gas": 46.98,
-      "hydro": 273.18,
-      "wind": 205.58,
-      "solar": 11.31,
-      "other_renewables": 51.91,
+      "coal": 251.87,
+      "gas": 47.08,
+      "hydro": 273.24,
+      "wind": 205.6,
+      "solar": 11.45,
+      "other_renewables": 52.05,
       "other_fossil": 2.31,
       "other": 1.89
     },
-    "totalGWh": 844.78,
-    "renewableShare": 64.2
+    "totalGWh": 845.5,
+    "renewableShare": 64.1
+  },
+  {
+    "date": "2026-11-30",
+    "hoursAvailable": 24,
+    "unit": "MWh",
+    "totalsGWh": {
+      "coal": 298.61,
+      "gas": 102.69,
+      "hydro": 302.83,
+      "wind": 238.07,
+      "solar": 5.29,
+      "other_renewables": 52.11,
+      "other_fossil": 2.37,
+      "other": 1.65
+    },
+    "totalGWh": 1003.62,
+    "renewableShare": 59.6
+  },
+  {
+    "date": "2026-12-01",
+    "hoursAvailable": 23,
+    "unit": "MWh",
+    "totalsGWh": {
+      "coal": 301.54,
+      "gas": 123.0,
+      "hydro": 302.07,
+      "wind": 213.76,
+      "solar": 4.8,
+      "other_renewables": 48.42,
+      "other_fossil": 2.23,
+      "other": 1.5
+    },
+    "totalGWh": 997.33,
+    "renewableShare": 57.1
   }
 ]
