@@ -6077,12 +6077,12 @@
       "gas": 111.73,
       "hydro": 363.65,
       "wind": 124.69,
-      "solar": 16.33,
-      "other_renewables": 55.04,
+      "solar": 16.51,
+      "other_renewables": 55.13,
       "other_fossil": 1.42,
       "other": 1.94
     },
-    "totalGWh": 1012.66,
+    "totalGWh": 1012.92,
     "renewableShare": 55.3
   },
   {
@@ -6090,33 +6090,67 @@
     "hoursAvailable": 24,
     "unit": "MWh",
     "totalsGWh": {
-      "coal": 317.39,
-      "gas": 99.93,
-      "hydro": 370.99,
-      "wind": 151.75,
-      "solar": 14.44,
-      "other_renewables": 54.16,
+      "coal": 317.46,
+      "gas": 100.03,
+      "hydro": 371.02,
+      "wind": 152.15,
+      "solar": 14.78,
+      "other_renewables": 54.32,
       "other_fossil": 1.44,
       "other": 1.94
     },
-    "totalGWh": 1012.03,
-    "renewableShare": 58.4
+    "totalGWh": 1013.14,
+    "renewableShare": 58.5
   },
   {
     "date": "2026-12-26",
     "hoursAvailable": 24,
     "unit": "MWh",
     "totalsGWh": {
-      "coal": 308.72,
-      "gas": 55.65,
-      "hydro": 350.02,
-      "wind": 200.54,
-      "solar": 10.12,
-      "other_renewables": 54.81,
-      "other_fossil": 1.39,
+      "coal": 308.99,
+      "gas": 55.74,
+      "hydro": 350.15,
+      "wind": 200.9,
+      "solar": 10.41,
+      "other_renewables": 55.21,
+      "other_fossil": 1.44,
       "other": 2.27
     },
-    "totalGWh": 983.52,
+    "totalGWh": 985.11,
     "renewableShare": 62.6
+  },
+  {
+    "date": "2026-12-27",
+    "hoursAvailable": 24,
+    "unit": "MWh",
+    "totalsGWh": {
+      "coal": 253.09,
+      "gas": 48.83,
+      "hydro": 291.4,
+      "wind": 242.72,
+      "solar": 8.21,
+      "other_renewables": 54.84,
+      "other_fossil": 1.4,
+      "other": 2.27
+    },
+    "totalGWh": 902.76,
+    "renewableShare": 66.1
+  },
+  {
+    "date": "2026-12-28",
+    "hoursAvailable": 24,
+    "unit": "MWh",
+    "totalsGWh": {
+      "coal": 320.88,
+      "gas": 190.26,
+      "hydro": 365.32,
+      "wind": 101.77,
+      "solar": 5.52,
+      "other_renewables": 55.29,
+      "other_fossil": 1.34,
+      "other": 2.22
+    },
+    "totalGWh": 1042.59,
+    "renewableShare": 50.6
   }
 ]
