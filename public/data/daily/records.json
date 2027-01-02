@@ -1,16 +1,16 @@
 {
-  "year": 2026,
-  "daysCounted": 365,
+  "year": 2027,
+  "daysCounted": 1,
   "recordWindDay": {
-    "date": "2026-11-13",
-    "windGWh": 274.37
+    "date": "2027-01-01",
+    "windGWh": 180.9
   },
   "recordSolarDay": {
-    "date": "2026-06-30",
-    "solarGWh": 40.81
+    "date": "2027-01-01",
+    "solarGWh": 19.08
   },
   "recordRenewableShareDay": {
-    "date": "2026-05-29",
-    "renewableShare": 78.2
+    "date": "2027-01-01",
+    "renewableShare": 66.2
   }
 }
